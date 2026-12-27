@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 04:30:47",
+  "generated_at": "2026-12-27 04:12:23",
   "company_profile": {
     "company_name": "NovaFactory AI",
     "business_area": "제조업 AI 비전 품질검사",
@@ -38,7 +38,7 @@
   "llm_used": false,
   "top_10": [
     {
-      "article_id": "live_239905",
+      "article_id": "live_591273",
       "category": "시장동향",
       "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아 - 보안뉴스",
       "date": "2026-12-25",
@@ -48,7 +48,7 @@
       "source_name": "보안뉴스",
       "company_tag": "자동화",
       "keywords": "자동화",
-      "collected_at": "2026-12-26 04:30:40",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -56,7 +56,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 자동화, 클라우드)"
     },
     {
-      "article_id": "live_996565",
+      "article_id": "live_141758",
       "category": "시장동향",
       "title": "R&D 자동화 51% 껑충... AI는 AI 개발을 어떻게 바꾸고 있나 - 네이버 프리미엄콘텐츠",
       "date": "2026-12-24",
@@ -66,7 +66,7 @@
       "source_name": "네이버 프리미엄콘텐츠",
       "company_tag": "자동화",
       "keywords": "자동화",
-      "collected_at": "2026-12-26 04:30:40",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -74,25 +74,25 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 자동화) | 정부/R&D 지원사업(R&D)"
     },
     {
-      "article_id": "live_720093",
+      "article_id": "live_512689",
       "category": "시장동향",
-      "title": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정 - 보안뉴스",
-      "date": "2026-12-24",
-      "content": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정 보안뉴스",
-      "summary": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정 보안뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa1d0al8xdWhJaERuZ2luWXN5VDhPRVo5dU9BSnNiUDA4LWtpdXVLVE5ZOG42Zml3amFPVFVLQlRwcTFjOEotWHJVTFpxcFJjR05BeVVad1psOUdpTTlkTTlhY3gwU0h3VEww?oc=5",
-      "source_name": "보안뉴스",
+      "title": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓 백업도 없다 - 위키트리",
+      "date": "2026-12-23",
+      "content": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓 백업도 없다 위키트리",
+      "summary": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓 백업도 없다 위키트리",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hUWdlNjR6bExFTkNxTk9Wa2QyOFEwTGhFc1NENmxySHFXb21qVXRNYWV3Unk0YzhaRmJ2bHdWM3BicC1ybEdnWkNxaGNXbUNLVVV4cDlB?oc=5",
+      "source_name": "위키트리",
       "company_tag": "자동화",
       "keywords": "자동화",
-      "collected_at": "2026-12-26 04:30:40",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
       "relevance_score": 24,
-      "recommendation_reason": "핵심 기술 키워드(AI, 자동화) | 정부/R&D 지원사업(R&D)"
+      "recommendation_reason": "핵심 기술 키워드(AI, 자동화, 클라우드)"
     },
     {
-      "article_id": "live_574116",
+      "article_id": "live_936363",
       "category": "시장동향",
       "title": "[헬로AX] 브이원텍, AI 검사 플랫폼 'WithAI 2.1'로 제조 품질검사 자동화 확대 - 헬로티",
       "date": "2026-11-28",
@@ -102,7 +102,7 @@
       "source_name": "헬로티",
       "company_tag": "품질검사",
       "keywords": "품질검사",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -110,7 +110,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 품질검사, 자동화)"
     },
     {
-      "article_id": "live_889521",
+      "article_id": "live_638469",
       "category": "시장동향",
       "title": "[마켓 HOT 뉴스] KGC, '스마트팩토리' 고도화…AI 품질검사에 태양광 설비까지 - 비즈월드",
       "date": "2026-11-05",
@@ -120,7 +120,7 @@
       "source_name": "비즈월드",
       "company_tag": "품질검사",
       "keywords": "품질검사",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -128,7 +128,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_700708",
+      "article_id": "live_268961",
       "category": "시장동향",
       "title": "KGC, AI 품질검사·태양광 확대…스마트팩토리 고도화 - 전자신문",
       "date": "2026-11-04",
@@ -138,7 +138,7 @@
       "source_name": "전자신문",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -146,7 +146,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_210118",
+      "article_id": "live_081321",
       "category": "시장동향",
       "title": "KGC, AI 품질검사·태양광 설비 확대…스마트팩토리 고도화 - 연합뉴스",
       "date": "2026-11-04",
@@ -156,7 +156,7 @@
       "source_name": "연합뉴스",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -164,7 +164,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_717846",
+      "article_id": "live_174876",
       "category": "시장동향",
       "title": "KGC, AI 품질검사·태양광 설비 확대…스마트팩토리 고도화 - 매일일보",
       "date": "2026-11-04",
@@ -174,7 +174,7 @@
       "source_name": "매일일보",
       "company_tag": "품질검사",
       "keywords": "품질검사",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -182,7 +182,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_654900",
+      "article_id": "live_238865",
       "category": "시장동향",
       "title": "GC녹십자, LG CNS와 스마트공장 구축…AI 자동화 추진 - 연합뉴스",
       "date": "2026-10-14",
@@ -192,7 +192,7 @@
       "source_name": "연합뉴스",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -200,7 +200,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 자동화) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_912056",
+      "article_id": "live_897934",
       "category": "시장동향",
       "title": "AI 스마트팩토리와 사출성형 자동화 - 플라스틱코리아",
       "date": "2026-07-10",
@@ -210,7 +210,7 @@
       "source_name": "플라스틱코리아",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -220,7 +220,7 @@
   ],
   "all_recommendations": [
     {
-      "article_id": "live_239905",
+      "article_id": "live_591273",
       "category": "시장동향",
       "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아 - 보안뉴스",
       "date": "2026-12-25",
@@ -230,7 +230,7 @@
       "source_name": "보안뉴스",
       "company_tag": "자동화",
       "keywords": "자동화",
-      "collected_at": "2026-12-26 04:30:40",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -238,7 +238,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 자동화, 클라우드)"
     },
     {
-      "article_id": "live_996565",
+      "article_id": "live_141758",
       "category": "시장동향",
       "title": "R&D 자동화 51% 껑충... AI는 AI 개발을 어떻게 바꾸고 있나 - 네이버 프리미엄콘텐츠",
       "date": "2026-12-24",
@@ -248,7 +248,7 @@
       "source_name": "네이버 프리미엄콘텐츠",
       "company_tag": "자동화",
       "keywords": "자동화",
-      "collected_at": "2026-12-26 04:30:40",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -256,25 +256,25 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 자동화) | 정부/R&D 지원사업(R&D)"
     },
     {
-      "article_id": "live_720093",
+      "article_id": "live_512689",
       "category": "시장동향",
-      "title": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정 - 보안뉴스",
-      "date": "2026-12-24",
-      "content": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정 보안뉴스",
-      "summary": "KISA ‘AI 사이버 보안관제 자동화 기술’, 국가 R&D 우수성과 100선 선정 보안뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa1d0al8xdWhJaERuZ2luWXN5VDhPRVo5dU9BSnNiUDA4LWtpdXVLVE5ZOG42Zml3amFPVFVLQlRwcTFjOEotWHJVTFpxcFJjR05BeVVad1psOUdpTTlkTTlhY3gwU0h3VEww?oc=5",
-      "source_name": "보안뉴스",
+      "title": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓 백업도 없다 - 위키트리",
+      "date": "2026-12-23",
+      "content": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓 백업도 없다 위키트리",
+      "summary": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓 백업도 없다 위키트리",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hUWdlNjR6bExFTkNxTk9Wa2QyOFEwTGhFc1NENmxySHFXb21qVXRNYWV3Unk0YzhaRmJ2bHdWM3BicC1ybEdnWkNxaGNXbUNLVVV4cDlB?oc=5",
+      "source_name": "위키트리",
       "company_tag": "자동화",
       "keywords": "자동화",
-      "collected_at": "2026-12-26 04:30:40",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
       "relevance_score": 24,
-      "recommendation_reason": "핵심 기술 키워드(AI, 자동화) | 정부/R&D 지원사업(R&D)"
+      "recommendation_reason": "핵심 기술 키워드(AI, 자동화, 클라우드)"
     },
     {
-      "article_id": "live_574116",
+      "article_id": "live_936363",
       "category": "시장동향",
       "title": "[헬로AX] 브이원텍, AI 검사 플랫폼 'WithAI 2.1'로 제조 품질검사 자동화 확대 - 헬로티",
       "date": "2026-11-28",
@@ -284,7 +284,7 @@
       "source_name": "헬로티",
       "company_tag": "품질검사",
       "keywords": "품질검사",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -292,7 +292,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 품질검사, 자동화)"
     },
     {
-      "article_id": "live_889521",
+      "article_id": "live_638469",
       "category": "시장동향",
       "title": "[마켓 HOT 뉴스] KGC, '스마트팩토리' 고도화…AI 품질검사에 태양광 설비까지 - 비즈월드",
       "date": "2026-11-05",
@@ -302,7 +302,7 @@
       "source_name": "비즈월드",
       "company_tag": "품질검사",
       "keywords": "품질검사",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -310,7 +310,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_700708",
+      "article_id": "live_268961",
       "category": "시장동향",
       "title": "KGC, AI 품질검사·태양광 확대…스마트팩토리 고도화 - 전자신문",
       "date": "2026-11-04",
@@ -320,7 +320,7 @@
       "source_name": "전자신문",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -328,7 +328,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_210118",
+      "article_id": "live_081321",
       "category": "시장동향",
       "title": "KGC, AI 품질검사·태양광 설비 확대…스마트팩토리 고도화 - 연합뉴스",
       "date": "2026-11-04",
@@ -338,7 +338,7 @@
       "source_name": "연합뉴스",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -346,7 +346,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_717846",
+      "article_id": "live_174876",
       "category": "시장동향",
       "title": "KGC, AI 품질검사·태양광 설비 확대…스마트팩토리 고도화 - 매일일보",
       "date": "2026-11-04",
@@ -356,7 +356,7 @@
       "source_name": "매일일보",
       "company_tag": "품질검사",
       "keywords": "품질검사",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:18",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -364,7 +364,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 품질검사)"
     },
     {
-      "article_id": "live_654900",
+      "article_id": "live_238865",
       "category": "시장동향",
       "title": "GC녹십자, LG CNS와 스마트공장 구축…AI 자동화 추진 - 연합뉴스",
       "date": "2026-10-14",
@@ -374,7 +374,7 @@
       "source_name": "연합뉴스",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -382,7 +382,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 자동화) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_912056",
+      "article_id": "live_897934",
       "category": "시장동향",
       "title": "AI 스마트팩토리와 사출성형 자동화 - 플라스틱코리아",
       "date": "2026-07-10",
@@ -392,7 +392,7 @@
       "source_name": "플라스틱코리아",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -400,7 +400,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 자동화)"
     },
     {
-      "article_id": "live_888935",
+      "article_id": "live_594381",
       "category": "시장동향",
       "title": "[스마트팩토리 특집-①] LG전자, 단순 자동화 넘어 ‘AI 팩토리’로 진화…피지컬 AI·로봇 생태계 정조준 - 테크월드",
       "date": "2026-07-08",
@@ -410,7 +410,7 @@
       "source_name": "테크월드",
       "company_tag": "스마트팩토리",
       "keywords": "스마트팩토리",
-      "collected_at": "2026-12-26 04:30:39",
+      "collected_at": "2026-12-27 04:12:17",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -418,7 +418,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리, 자동화)"
     },
     {
-      "article_id": "live_131993",
+      "article_id": "live_505018",
       "category": "지원사업",
       "title": "스마트공장 10년 넘었는데 中企 AI 도입률 고작 1.4%…제조혁신 ‘제자리걸음’ - 현대경제",
       "date": "2026-12-24",
@@ -428,7 +428,7 @@
       "source_name": "현대경제",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -436,7 +436,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_135905",
+      "article_id": "live_497546",
       "category": "지원사업",
       "title": "포스코, 중소 제조기업 AI 전환 돕는다…스마트공장에 AI 트랙 신설 - 전남일보|진일보",
       "date": "2026-12-23",
@@ -446,7 +446,7 @@
       "source_name": "전남일보|진일보",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -454,7 +454,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_313980",
+      "article_id": "live_778929",
       "category": "지원사업",
       "title": "[AI 제조혁신]SEG솔라, 美 텍사스에 4GW 스마트공장 신설…생산능력 14.6GW로 확대 - 전국뉴스",
       "date": "2026-12-22",
@@ -464,7 +464,7 @@
       "source_name": "전국뉴스",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -472,7 +472,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_576477",
+      "article_id": "live_550716",
       "category": "지원사업",
       "title": "[AI로 여는 공장혁신]CJ제일제당, 제조현장 AI 혁신…스마트공장 고도화 속도 - 전국뉴스",
       "date": "2026-12-09",
@@ -482,7 +482,7 @@
       "source_name": "전국뉴스",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -490,7 +490,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_401526",
+      "article_id": "live_872000",
       "category": "지원사업",
       "title": "경기대진테크노파크, 2027년 스마트공장·제조AI·제조로봇 지원사업 소개 - 포천일보",
       "date": "2026-12-07",
@@ -500,7 +500,7 @@
       "source_name": "포천일보",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -508,7 +508,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_021264",
+      "article_id": "live_395986",
       "category": "지원사업",
       "title": "AI 자율공장 투자에 스마트팩토리주 들썩… 오픈베이스·삼성SDS '훨훨' - 핀포인트뉴스",
       "date": "2026-12-07",
@@ -518,7 +518,7 @@
       "source_name": "핀포인트뉴스",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -526,7 +526,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 스마트팩토리)"
     },
     {
-      "article_id": "live_936939",
+      "article_id": "live_278200",
       "category": "지원사업",
       "title": "경기남부 제조현장에 AI가…스마트공장 구축 최대 6억원 ‘지원’ - 중부일보",
       "date": "2026-12-06",
@@ -536,7 +536,7 @@
       "source_name": "중부일보",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -544,7 +544,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_621490",
+      "article_id": "live_463207",
       "category": "지원사업",
       "title": "중기부, 2696억원 투입해 스마트공장 1021곳 지원…제조업 AI 전환 본격화 - https://www.thedailyeconomy.kr/",
       "date": "2026-11-23",
@@ -554,7 +554,7 @@
       "source_name": "https://www.thedailyeconomy.kr/",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -562,7 +562,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_711542",
+      "article_id": "live_699932",
       "category": "지원사업",
       "title": "중소 제조기업 1021곳에 스마트공장 지원…AI 전환에 2696억 투입 - 중소기업투데이",
       "date": "2026-11-23",
@@ -572,7 +572,7 @@
       "source_name": "중소기업투데이",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -580,7 +580,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_881488",
+      "article_id": "live_633338",
       "category": "지원사업",
       "title": "“피드백 없는 AI는 죽은 것”···제조 AX, 현장 지킬 ‘K-FDE’ 키워야 - 더메디컬",
       "date": "2026-11-13",
@@ -590,7 +590,7 @@
       "source_name": "더메디컬",
       "company_tag": "AI 바우처",
       "keywords": "AI 바우처",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -598,7 +598,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI, 제조 AX)"
     },
     {
-      "article_id": "live_096701",
+      "article_id": "live_433771",
       "category": "지원사업",
       "title": "사출·조립부터 자동화 ‘공정 80%’ 완성 [스마트공장 혁신 제조업의 미래·(1) 천일엔지니어링] - 경인일보",
       "date": "2026-11-11",
@@ -608,7 +608,7 @@
       "source_name": "경인일보",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -616,7 +616,7 @@
       "recommendation_reason": "핵심 기술 키워드(자동화) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_665437",
+      "article_id": "live_936325",
       "category": "지원사업",
       "title": "스마트공장 공급기업 2500곳 시대…제조AI '끝까지 책임질' 곳은 드물다 - 매일일보",
       "date": "2026-11-02",
@@ -626,7 +626,7 @@
       "source_name": "매일일보",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -634,7 +634,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_909615",
+      "article_id": "live_642009",
       "category": "지원사업",
       "title": "인천TP 제조업 AI 전환 속도…스마트공장 성공모델 공유 - 브릿지경제",
       "date": "2026-10-28",
@@ -644,7 +644,7 @@
       "source_name": "브릿지경제",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -652,7 +652,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_302319",
+      "article_id": "live_724899",
       "category": "지원사업",
       "title": "아이지, 디지털 트윈 기반 스마트공장 교육으로 제조 AI 인재 양성 - 산업일보",
       "date": "2026-10-24",
@@ -662,7 +662,7 @@
       "source_name": "산업일보",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -670,7 +670,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_713624",
+      "article_id": "live_494541",
       "category": "지원사업",
       "title": "삼성은 스마트공장, SK는 자율팹…AI가 다시 쓰는 제조업 공식 [2027 테크퀘스트] - 이투데이",
       "date": "2026-10-22",
@@ -680,7 +680,7 @@
       "source_name": "이투데이",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -688,7 +688,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_273104",
+      "article_id": "live_260362",
       "category": "지원사업",
       "title": "중기부, 스마트공장 6800곳 지원 넘어 제조 AI로…이소영 장관 “중소기업이 혁신 주역 돼야” - 벤처스퀘어",
       "date": "2026-10-13",
@@ -698,7 +698,7 @@
       "source_name": "벤처스퀘어",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -706,7 +706,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_490452",
+      "article_id": "live_604756",
       "category": "지원사업",
       "title": "부산 제조업, 스마트공장 넘어 AI·자율제조로 - 산업저널",
       "date": "2026-10-12",
@@ -716,7 +716,7 @@
       "source_name": "산업저널",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -724,7 +724,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_860598",
+      "article_id": "live_679887",
       "category": "지원사업",
       "title": "AI 스마트공장 늘리는 中…국가대표처럼 숙련공 키운다 - 한국경제",
       "date": "2026-10-06",
@@ -734,7 +734,7 @@
       "source_name": "한국경제",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
@@ -742,7 +742,7 @@
       "recommendation_reason": "핵심 기술 키워드(AI) | 정부/R&D 지원사업(스마트공장)"
     },
     {
-      "article_id": "live_169019",
+      "article_id": "live_556134",
       "category": "지원사업",
       "title": "스마트공장 깔아놓고 71% 관리 끊겨…\"이대로 AI 얹으면 AX 멈춘다\" - 광주데일리뉴스",
       "date": "2026-10-03",
@@ -752,7 +752,7 @@
       "source_name": "광주데일리뉴스",
       "company_tag": "스마트공장",
       "keywords": "스마트공장",
-      "collected_at": "2026-12-26 04:30:41",
+      "collected_at": "2026-12-27 04:12:20",
       "has_null": "N",
       "is_duplicate_seed": "N",
       "data_origin": "live_rss",
